@@ -1,0 +1,22 @@
+{
+    "name": "Tiny-ML-algo",
+    "version": "1.0.0",
+    "description": "Tiny Recurrent Trend Predictive Neural Network",
+    "keywords": "neural network, machine learning, prediction, IoT",
+    "frameworks": "arduino",
+    "platforms": "*",
+    "dependencies": {
+        "bblanchon/ArduinoJson": "~7.4.2"
+    },
+    "build": {
+        "flags": [
+            "-Ialgo/include"
+        ],
+        "includeDir": ".",
+        "srcDir": ".",
+        "srcFilter": [
+            "-<*>",
+            "+<algo>"
+        ]
+    }
+}
